@@ -64,4 +64,6 @@ UTILISATION :
  zone de travail.
   Si on ne désire pas rezoomer, il suffit de sélectionner un autre outil.
 
+## License
 
+MIT — see [LICENSE](LICENSE).
